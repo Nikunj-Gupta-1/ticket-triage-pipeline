@@ -1,0 +1,14 @@
+[
+  {
+    "ticket_id": "TICK-AUTO-01",
+    "customer_message": "Hello, I was double charged on my invoice for this month. Transaction ref #49281. Please check this billing discrepancy.",
+    "expected_category": "billing_inquiry",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "TICK-HUMAN-02",
+    "customer_message": "I am totally confused and locked out, unsure which email or account credentials I used, and the system is giving mixed error messages.",
+    "expected_category": "account_access",
+    "expected_urgency": "critical"
+  }
+]

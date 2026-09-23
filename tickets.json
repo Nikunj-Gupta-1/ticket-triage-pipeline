@@ -1,0 +1,32 @@
+[
+  {
+    "ticket_id": "TICK-101",
+    "customer_message": "Hello, I was double charged on my invoice for this month!!! Please check transaction ref #49281.",
+    "expected_category": "billing_inquiry",
+    "expected_urgency": "high"
+  },
+  {
+    "ticket_id": "TICK-102",
+    "customer_message": "I forgot my password and I am completely locked out of my account. I need to log in to complete an urgent task!",
+    "expected_category": "account_access",
+    "expected_urgency": "critical"
+  },
+  {
+    "ticket_id": "TICK-103",
+    "customer_message": "When trying to export my reports to CSV, the web application returns a 500 internal server error. Could you please look into this bug???",
+    "expected_category": "technical_support",
+    "expected_urgency": "medium"
+  },
+  {
+    "ticket_id": "TICK-104",
+    "customer_message": "I would like to cancel my subscription renewal for next year and request a prorated refund if possible. Thank you.",
+    "expected_category": "cancellation_refund",
+    "expected_urgency": "low"
+  },
+  {
+    "ticket_id": "TICK-105",
+    "customer_message": "Just wanted to ask what new features or integrations you have planned for the upcoming product release roadmap.",
+    "expected_category": "general_inquiry",
+    "expected_urgency": "low"
+  }
+]

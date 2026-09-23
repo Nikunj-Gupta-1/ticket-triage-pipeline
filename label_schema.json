@@ -1,0 +1,15 @@
+{
+  "categories": [
+    "billing_inquiry",
+    "technical_support",
+    "account_access",
+    "cancellation_refund",
+    "general_inquiry"
+  ],
+  "urgency_levels": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ]
+}
